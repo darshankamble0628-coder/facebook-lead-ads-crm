@@ -65,6 +65,20 @@ table {
   border-collapse: collapse;
   background: white;
 }
+.search-box {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 15px;
+  margin: 20px 0;
+  border: 2px solid #1877f2;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-box:focus {
+  box-shadow: 0 0 8px rgba(24, 119, 242, 0.3);
+}
 
 th {
   background: #1877f2;
